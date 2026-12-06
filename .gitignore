@@ -26,3 +26,11 @@ dist-ssr
 # Behavioral Config (Strict Isolation)
 .agents/
 
+.env
+.env.*
+!.env.example
+client_secret*.json
+*client_secret*.json
+*.pem
+*.key
+*credentials*.json
